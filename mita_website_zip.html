@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maa International Travel Associates (MITA)</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Basic Reset & Typography */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+body { background-color: #ffffff; color: #1A4D8F; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+.container { width: 90%; max-width: 1200px; margin: auto; }
+
+/* Header */
+header { background-color: #1A4D8F; color: white; padding: 1rem 0; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center; }
+header .logo { font-size: 1.8rem; font-weight: bold; }
+header .lang-toggle button { background: none; border: 1px solid white; color: white; padding: 0.3rem 0.6rem; margin-left: 0.5rem; cursor: pointer; border-radius: 4px; }
+
+/* Hero Section */
+.hero { display: flex; flex-direction: column; justify-content: center; align-items: center; height: 80vh; text-align: center; background-color: #f0f4f8; padding: 2rem; }
+.hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+.hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+.cta-buttons a { display: inline-block; background-color: #1A4D8F; color: white; padding: 0.8rem 2rem; margin: 0.5rem; border-radius: 5px; transition: 0.3s; }
+.cta-buttons a:hover { background-color: #143d70; }
+
+/* Sections */
+section { padding: 4rem 0; }
+section h2 { text-align: center; font-size: 2rem; margin-bottom: 2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+
+/* Cards */
+.card { background-color: #ffffff; border: 1px solid #ddd; padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+.card h3 { margin-bottom: 1rem; color: #1A4D8F; }
+.card p { margin-bottom: 1rem; }
+.card a { display: inline-block; margin-top: 1rem; background-color: #1A4D8F; color: white; padding: 0.5rem 1.5rem; border-radius: 5px; transition: 0.3s; }
+.card a:hover { background-color: #143d70; }
+
+/* Contact */
+.contact-info { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1rem; }
+.contact-info a { color: #1A4D8F; font-weight: 500; }
+
+/* Footer */
+footer { background-color: #1A4D8F; color: white; text-align: center; padding: 1.5rem 0; margin-top: 2rem; }
+
+/* WhatsApp sticky button */
+.whatsapp-button { position: fixed; bottom: 20px; right: 20px; background-color: #25D366; color: white; padding: 1rem 1.2rem; border-radius: 50px; font-size: 1.2rem; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.2); z-index: 1000; text-decoration: none; }
+.whatsapp-button:hover { background-color: #1ebe57; }
+
+/* Responsive */
+@media(max-width:768px) { .hero h1 { font-size: 2rem; } }
+</style>
+</head>
+<body>
+
+<a href="https://wa.me/8801331539601" class="whatsapp-button" target="_blank">WhatsApp</a>
+
+<header class="container">
+    <div class="logo">MITA</div>
+    <div class="lang-toggle">
+        <button onclick="setLanguage('en')">EN</button>
+        <button onclick="setLanguage('bn')">বাংলা</button>
+    </div>
+</header>
+
+<section class="hero">
+    <h1 id="hero-title">Europe Work Permit & Visa Solutions You Can Trust</h1>
+    <p id="hero-subline">Romania & Portugal Work Permits | Visit Visa | Air Tickets</p>
+    <div class="cta-buttons">
+        <a href="https://wa.me/8801331539601" target="_blank" id="hero-whatsapp">Check Eligibility on WhatsApp</a>
+        <a href="#contact" id="hero-office">Visit Our Office</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 id="about-title">Why Choose MITA</h2>
+    <div class="container grid">
+        <div class="card">
+            <h3 id="card1-title">Physical Office in Sylhet</h3>
+            <p id="card1-text">Owned by Mohammed Rayhan Uddin, our office provides a transparent, professional environment for clients.</p>
+        </div>
+        <div class="card">
+            <h3 id="card2-title">Transparent & Ethical Process</h3>
+            <p id="card2-text">We guide you through visa applications without false promises or hidden fees.</p>
+        </div>
+        <div class="card">
+            <h3 id="card3-title">Specialized Guidance</h3>
+            <p id="card3-text">Focused on Romania & Portugal work permits, ensuring you follow the correct steps efficiently.</p>
+        </div>
+    </div>
+</section>
+
+<section id="work-permit">
+    <h2 id="wp-title">Europe Work Permit Services</h2>
+    <div class="container grid">
+        <div class="card">
+            <h3 id="wp1-title">Romania Work Permit</h3>
+            <p id="wp1-text">Applications from Bangladesh, Kuwait, Malaysia, Oman, Singapore.</p>
+            <p>Driver & logistics sector support with step-by-step guidance.</p>
+            <a href="https://wa.me/8801331539601" target="_blank" id="wp1-btn">Check Eligibility on WhatsApp</a>
+        </div>
+        <div class="card">
+            <h3 id="wp2-title">Portugal D1 Work Visa</h3>
+            <p id="wp2-text">Eligibility check, document preparation, and application assistance.</p>
+            <a href="https://wa.me/8801331539601" target="_blank" id="wp2-btn">Check Eligibility on WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <h2 id="other-title">Other Services</h2>
+    <div class="container grid">
+        <div class="card"><h3 id="s1">USA & UK Visit Visa</h3><p>Professional assistance for visit visas.</p></div>
+        <div class="card"><h3 id="s2">Visit Visa for Other Countries</h3><p>We process visit visas for multiple countries efficiently.</p></div>
+        <div class="card"><h3 id="s3">Air Tickets</h3><p>Domestic and international ticketing made easy.</p></div>
+        <div class="card"><h3 id="s4">Passport & Police Clearance</h3><p>Guided application process for passports and police clearance.</p></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 id="contact-title">Contact Us</h2>
+    <div class="contact-info container">
+        <p>📍 1/2A, Rouf Complex, Kumarpara, Sylhet</p>
+        <p>📞 <a href="https://wa.me/40790961322" target="_blank">+40 790 961 322</a> | <a href="https://wa.me/8801331539601" target="_blank">+880 1331-539601</a></p>
+        <p>✉ <a href="mailto:rayhanuddin.ri@gmail.com">rayhanuddin.ri@gmail.com</a></p>
+        <p>👍 <a href="https://www.facebook.com/share/1DZJyF6qfk/" target="_blank">Facebook Page</a></p>
+        <iframe src="https://maps.google.com/maps?q=1/2A%20Rouf%20Complex,%20Kumarpara,%20Sylhet&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Maa International Travel Associates (MITA). All rights reserved.
+</footer>
+
+<script>
+const texts = {
+    en: {
+        'hero-title': 'Europe Work Permit & Visa Solutions You Can Trust',
+        'hero-subline': 'Romania & Portugal Work Permits | Visit Visa | Air Tickets',
+        'hero-whatsapp': 'Check Eligibility on WhatsApp',
+        'hero-office': 'Visit Our Office',
+        'about-title': 'Why Choose MITA',
+        'card1-title': 'Physical Office in Sylhet',
+        'card1-text': 'Owned by Mohammed Rayhan Uddin, our office provides a transparent, professional environment for clients.',
+        'card2-title': 'Transparent & Ethical Process',
+        'card2-text': 'We guide you through visa applications without false promises or hidden fees.',
+        'card3-title': 'Specialized Guidance',
+        'card3-text': 'Focused on Romania & Portugal work permits, ensuring you follow the correct steps efficiently.',
+        'wp-title': 'Europe Work Permit Services',
+        'wp1-title': 'Romania Work Permit',
+        'wp1-text': 'Applications from Bangladesh, Kuwait, Malaysia, Oman, Singapore.',
+        'wp1-btn': 'Check Eligibility on WhatsApp',
+        'wp2-title': 'Portugal D1 Work Visa',
+        'wp2-text': 'Eligibility check, document preparation, and application assistance.',
+        'wp2-btn': 'Check Eligibility on WhatsApp',
+        'other-title': 'Other Services',
+        's1': 'USA & UK Visit Visa',
+        's2': 'Visit Visa for Other Countries',
+        's3': 'Air Tickets',
+        's4': 'Passport & Police Clearance',
+        'contact-title': 'Contact Us'
+    },
+    bn: {
+        'hero-title': 'ইউরোপ ওয়ার্ক পারমিট ও ভিসা প্রসেসিং — নির্ভরযোগ্য ও স্বচ্ছ সেবা',
+        'hero-subline': 'রোমানিয়া ও পর্তুগাল ওয়ার্ক পারমিট | ভিজিট ভিসা | বিমান টিকেট',
+        'hero-whatsapp': 'হোয়াটসঅ্যাপে যোগ্যতা যাচাই করুন',
+        'hero-office': 'আমাদের অফিসে আসুন',
+        'about-title': 'কেন MITA নির্বাচন করবেন',
+        'card1-title': 'সিলেটে অফিস',
+        'card1-text': 'মালিক: মোহাম্মদ রায়হান উদ্দিন, স্বচ্ছ ও পেশাদার পরিবেশে ক্লায়েন্টদের সহায়তা প্রদান।',
+        'card2-title': 'স্বচ্ছ ও ন্যায্য প্রক্রিয়া',
+        'card2-text': 'ভিসা আবেদন প্রক্রিয়ায় আমরা মিথ্যা আশ্বাস বা লুকানো ফি নেই।',
+        'card3-title': 'বিশেষজ্ঞ নির্দেশনা',
+        'card3-text': 'রোমানিয়া ও পর্তুগাল ওয়ার্ক পারমিটের জন্য ধাপে ধাপে সহায়তা।',
+        'wp-title': 'ইউরোপ ওয়ার্ক পারমিট সেবা',
+        'wp1-title': 'রোমানিয়া ওয়ার্ক পারমিট',
+        'wp1-text': 'বাংলাদেশ, কুয়েত, মালয়েশিয়া, ওমান, সিঙ্গাপুর থেকে আবেদন।',
+        'wp1-btn': 'হোয়াটসঅ্যাপে যোগ্যতা যাচাই করুন',
+        'wp2-title': 'পর্তুগাল D1 ওয়ার্ক ভিসা',
+        'wp2-text': 'যোগ্যতা যাচাই, নথি প্রস্তুতি, আবেদন সহায়তা।',
+        'wp2-btn': 'হোয়াটসঅ্যাপে যোগ্যতা যাচাই করুন',
+        'other-title': 'অন্যান্য সেবা',
+        's1': 'মার্কিন যুক্তরাষ্ট্র ও যুক্তরাজ্য ভিজিট ভিসা',
+        's2': 'অন্য দেশের ভিজিট ভিসা',
+        's3': 'বিমান টিকেট',
+        's4': 'পাসপোর্ট ও পুলিশ ক্লিয়ারেন্স',
+        'contact-title': 'যোগাযোগ করুন'
+    }
+};
+
+function setLanguage(lang) {
+    Object.keys(texts[lang]).forEach(id => {
+        if(document.getElementById(id)){
+            document.getElementById(id).innerText = texts[lang][id];
+        }
+    });
+}
+</script>
+
+</body>
+</html>
